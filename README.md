@@ -10,8 +10,7 @@ generates automatic BUY/WAIT signals daily at 9:15 AM.
 **Abdul Rehan** | Data Analytics & Automation Specialist
 - Email: abdulrehan867@gmail.com
 - Location: Amravati, Maharashtra, India
-- LinkedIn: [www.linkedin.com/in/
-abdul-rehan-928b80394]
+- LinkedIn: www.linkedin.com/in/abdul-rehan-928b80394
 
 ## Today's Signal (2026-04-20)
 - Current Price   : Rs.1365.00
